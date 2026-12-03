@@ -1,0 +1,6 @@
+build/
+*.o
+*.exe
+*.bmp
+particle_sandbox
+.DS_Store
