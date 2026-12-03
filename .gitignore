@@ -2,5 +2,6 @@ build/
 *.o
 *.exe
 *.bmp
+*.pdf
 particle_sandbox
 .DS_Store
